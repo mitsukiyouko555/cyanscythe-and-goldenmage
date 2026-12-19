@@ -381,9 +381,9 @@ Another use case would be that different distros could have different configurat
 
 Next, let's proceed with a simple example - the oranges.sls that we had earlier... What if we want our Ubuntu servers to have apples.txt and our Kali (or RHEL or whatever other OS) vms to have oranges.txt, we can easily arrange that with Grains and Jinja.
 
-To see what existing grains are available, run "salt '/<minion>' grains.items".
+To see what existing grains are available, run "salt '\<minion>' grains.items".
 
-This would give you a list of all the grains you can target. If you're on a server where you can't scroll up or down, you can run "salt '/<minion>' grains.items | less" or "salt '/<minion>' grains.items >> grains.txt" to export the output into the "grains.txt" file and read it with "less grains.txt" so that you can scroll up and down.
+This would give you a list of all the grains you can target. If you're on a server where you can't scroll up or down, you can run "salt '\<minion>' grains.items | less" or "salt '\<minion>' grains.items >> grains.txt" to export the output into the "grains.txt" file and read it with "less grains.txt" so that you can scroll up and down.
 
 ![grains.items](assets/content/automatingSecurelyWithSalt/img/24.png)
 
